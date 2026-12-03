@@ -1,0 +1,39 @@
+.scruter-analytics__status {
+	margin: 16px 0;
+	padding: 12px 16px;
+	border-left: 4px solid #8c8f94;
+	background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.scruter-analytics__status--on {
+	border-left-color: #00a32a;
+}
+.scruter-analytics__status--off {
+	border-left-color: #dba617;
+}
+.scruter-analytics__notes {
+	list-style: disc;
+	margin-left: 20px;
+	max-width: 62em;
+}
+.scruter-analytics__connect {
+	margin: 16px 0;
+	padding: 4px 16px 12px;
+	max-width: 62em;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+.scruter-analytics .form-table .scruter-analytics__lead {
+	margin: 0 0 6px;
+}
+.scruter-analytics__roles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 20px;
+}
+.scruter-analytics__event {
+	margin: 10px 0 4px;
+}
+.scruter-analytics__event label {
+	margin-right: 6px;
+}

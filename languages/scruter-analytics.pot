@@ -1,0 +1,227 @@
+# Copyright (C) 2026 Scruter
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Scruter Analytics 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/scruter-analytics\n"
+"Last-Translator: Scruter <contact@scruter.net>\n"
+"Language-Team: Scruter <contact@scruter.net>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T21:33:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: scruter-analytics\n"
+
+#. Plugin Name of the plugin
+#: scruter-analytics.php
+#: includes/class-scruter-analytics-admin.php:26
+#: includes/class-scruter-analytics-admin.php:27
+#: includes/class-scruter-analytics-admin.php:121
+msgid "Scruter Analytics"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: scruter-analytics.php
+msgid "https://scruter.net/docs/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: scruter-analytics.php
+msgid "Privacy-first audience measurement by Scruter Analytics, a European web analytics service without cookies. Adds the Scruter Analytics script to the public pages of the site."
+msgstr ""
+
+#. Author of the plugin
+#: scruter-analytics.php
+msgid "Scruter"
+msgstr ""
+
+#. Author URI of the plugin
+#: scruter-analytics.php
+msgid "https://scruter.net"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:55
+#: includes/class-scruter-analytics-admin.php:140
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: link to the settings page.
+#: includes/class-scruter-analytics-admin.php:77
+#, php-format
+msgid "Scruter Analytics is active but has no site code yet, so nothing is measured. %s"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:78
+msgid "Connect it to Scruter"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:125
+msgid "Scruter Analytics is measuring this site."
+msgstr ""
+
+#. translators: %s: the site code.
+#: includes/class-scruter-analytics-admin.php:128
+#, php-format
+msgid "The script is added to every public page, with the code %s."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:133
+msgid "The script is switched off."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:133
+msgid "Nothing is measured."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:135
+msgid "Connect the plugin to Scruter, or enter your site code, to start."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:135
+msgid "Until then nothing is measured."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:145
+msgid "Site code"
+msgstr ""
+
+#. translators: %s: link to the Scruter console.
+#: includes/class-scruter-analytics-admin.php:149
+#, php-format
+msgid "Filled in by « Connect to Scruter », or find it in the %s, in Site settings › Script. You can also paste the whole script tag."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:150
+msgid "Scruter console"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:154
+msgid "Script"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:156
+msgid "Measure the visits of this site"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:158
+msgid "Logged-in visitors"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:158
+msgid "Do not count the visits of logged-in users with these roles"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:159
+msgid "Do not count the visits of logged-in users with these roles:"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:166
+msgid "Pages not measured"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:168
+msgid "Paths separated by commas; * stands for the rest of the address. Nothing is sent from these pages."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:171
+msgid "Measured domains"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:173
+msgid "Leave empty to measure every domain of the site. Otherwise only these host names send visits (a leading www. is ignored): a staging copy of the site then sends nothing."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:176
+msgid "Do Not Track"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:178
+msgid "Send nothing from browsers that ask not to be tracked"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:181
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:184
+msgid "Send the revenue of each order, once, from its order received page"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:185
+msgid "Event name"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:187
+msgid "Only the order total and its currency are sent: no order number, no customer data. Create a goal on this event in Scruter to see the revenue by source."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:195
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:196
+msgid "Scruter Analytics sets no cookie and stores no personal data: no consent banner is needed for it."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:197
+msgid "With Scruter CMP, there is nothing to set: the banner never blocks Scruter Analytics, and the CMP does not load it a second time."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:198
+msgid "Outbound links, file downloads and the other measurement options are set in the Scruter console, in Site settings › Script."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:199
+msgid "The script is kept out of the « Delay JavaScript » options of caching plugins. If yours still delays it, exclude cdn.scruter.net from them and clear its cache."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:200
+msgid "If the Scruter script is also in your theme or added by another plugin, remove it there: visits would be counted twice."
+msgstr ""
+
+#: includes/class-scruter-analytics-admin.php:202
+msgid "Scruter Analytics documentation"
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:92
+msgid "Sorry, you are not allowed to manage options for this site."
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:167
+msgid "Connected: the site code was filled in from your Scruter account."
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:169
+msgid "This connection has expired or was not started here. Click « Connect to Scruter » again."
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:171
+msgid "The Scruter console sent back a site code this plugin does not accept. Paste the code by hand below."
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:175
+#: includes/class-scruter-analytics-connect.php:180
+msgid "Connect to Scruter"
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:176
+msgid "Sign in to your Scruter account, choose the site and come back here with its code filled in. Only the public site code is sent back; no password or key is shared."
+msgstr ""
+
+#: includes/class-scruter-analytics-connect.php:182
+msgid "Opens app.scruter.net. The domain of this WordPress admin must be the domain of the Scruter site, one of its subdomains or one of its allowed domains; otherwise paste the code below."
+msgstr ""
+
+#: includes/class-scruter-analytics-settings.php:255
+msgid "This is not a valid Scruter site code. It looks like ATMONA01: 6 to 16 letters and digits. You find it in the Scruter console, in Site settings › Script."
+msgstr ""
+
+#: includes/class-scruter-analytics-settings.php:266
+msgid "Some pages to leave out were not kept: each one starts with / (for example /my-account/*), 30 at most."
+msgstr ""
+
+#: includes/class-scruter-analytics-settings.php:275
+msgid "Some domains were not kept: write host names only, such as example.com, 30 at most."
+msgstr ""
